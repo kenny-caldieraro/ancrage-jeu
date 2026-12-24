@@ -1,0 +1,69 @@
+# Ancrage
+
+> Ancrage est un jeu d'usine et d'automatisation pour iPhone et Android, créé par Webplayground Studio. Ancrage is a factory automation game for iPhone and Android.
+
+## Français
+
+### Ancrage, c’est quoi ?
+C’est un jeu d’usine et d’automatisation pour téléphone. Tu creuses du minerai, tu relies des machines avec des tapis et tu fabriques des objets de plus en plus complexes. Le but est de réveiller les 10 000 colons d’une arche écrasée.
+
+### Est-ce que le jeu est gratuit ?
+Le début est gratuit, sans limite de temps, jusqu’au réveil des 100 premiers colons. Un seul achat de 4,99 €, valable à vie, ouvre tout le reste.
+
+### Y a-t-il de la publicité ou un abonnement ?
+Non. Il n’y a ni publicité, ni abonnement, ni monnaie à acheter.
+
+### Peut-on jouer sans internet ?
+Oui, tout le jeu marche hors ligne. Internet sert pour l’achat et, sur iPhone, pour la sauvegarde iCloud et les succès Game Center.
+
+### Sur quels appareils ?
+Sur iPhone et sur téléphone Android, à l’horizontale, en français et en anglais. La sortie est pour bientôt.
+
+### Est-ce difficile de débuter ?
+Un guide te mène pas à pas, de la première foreuse au premier réveil. Quand une machine s’arrête, le jeu te montre laquelle et pourquoi.
+
+### Peut-on jouer sans se faire attaquer ?
+Oui. Le mode paisible retire les attaques. Tu gardes l’usine, la recherche et l’histoire.
+
+### Quelle taille peut avoir l’usine ?
+La base montrée sur cette page compte 4 295 bâtiments. Sur un iPhone 18 Pro, elle tourne à environ 60 images par seconde.
+
+### Que deviennent mes données ?
+Rien n’est collecté. Ta partie reste sur ton téléphone et, si tu l’utilises, dans ton propre iCloud.
+
+## English
+
+### What is Ancrage?
+It is a factory and automation game for phones. You mine ore, link machines with belts and make more and more complex items. The goal is to wake the 10,000 colonists of a crashed ark.
+
+### Is the game free?
+The start is free, with no time limit, until you wake the first 100 colonists. One single lifetime purchase of €4.99 opens everything else.
+
+### Are there ads or a subscription?
+No. There are no ads, no subscription and no currency to buy.
+
+### Can I play offline?
+Yes, the whole game works offline. Internet is only used for the purchase and, on iPhone, for the iCloud backup and Game Center achievements.
+
+### Which devices does it run on?
+iPhone and Android phones, in landscape, in English and French. It is coming soon.
+
+### Is it hard to get started?
+A guide takes you step by step from the first drill to the first awakening. When a machine stops, the game shows you which one and why.
+
+### Can I play without being attacked?
+Yes. Peaceful mode removes the attacks. You keep the factory, the research and the story.
+
+### How big can a factory get?
+The base shown on this page has 4,295 buildings. On an iPhone 18 Pro it runs at about 60 frames per second.
+
+### What happens to my data?
+Nothing is collected. Your game stays on your phone and, if you use it, in your own iCloud.
+
+## Pages
+
+- [Accueil](https://kenny-caldieraro.github.io/ancrage-jeu/)
+- [Home, English](https://kenny-caldieraro.github.io/ancrage-jeu/en/)
+- [Guide : recettes, électricité, nucléaire](https://kenny-caldieraro.github.io/ancrage-jeu/guide/)
+- [Guide: recipes, power, nuclear](https://kenny-caldieraro.github.io/ancrage-jeu/en/guide/)
+- [Confidentialité / Privacy](https://kenny-caldieraro.github.io/ancrage-jeu/confidentialite/)
