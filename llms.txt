@@ -17,7 +17,7 @@ Non. Il n’y a ni publicité, ni abonnement, ni monnaie à acheter.
 Oui, tout le jeu marche hors ligne. Internet sert pour l’achat et, sur iPhone, pour la sauvegarde iCloud et les succès Game Center.
 
 ### Sur quels appareils ?
-Sur iPhone et sur téléphone Android, à l’horizontale, en français et en anglais. La sortie est pour bientôt.
+Sur iPhone et sur téléphone Android, à l’horizontale, en français et en anglais. Le jeu est disponible sur Google Play. La version iPhone arrive bientôt.
 
 ### Est-ce difficile de débuter ?
 Un guide te mène pas à pas, de la première foreuse au premier réveil. Quand une machine s’arrête, le jeu te montre laquelle et pourquoi.
@@ -46,7 +46,7 @@ No. There are no ads, no subscription and no currency to buy.
 Yes, the whole game works offline. Internet is only used for the purchase and, on iPhone, for the iCloud backup and Game Center achievements.
 
 ### Which devices does it run on?
-iPhone and Android phones, in landscape, in English and French. It is coming soon.
+iPhone and Android phones, in landscape, in English and French. The game is available on Google Play. The iPhone version is coming soon.
 
 ### Is it hard to get started?
 A guide takes you step by step from the first drill to the first awakening. When a machine stops, the game shows you which one and why.
